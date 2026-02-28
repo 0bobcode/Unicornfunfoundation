@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd widget && npm ci && npm run build:site",
+  "outputDirectory": "widget/dist",
+  "installCommand": "cd widget && npm ci",
+  "framework": null,
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
